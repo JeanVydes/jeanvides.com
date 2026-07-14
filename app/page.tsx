@@ -1477,10 +1477,10 @@ export default function Portfolio() {
           <div className="grid grid-rows-[1fr_auto] overflow-hidden">
             <div className="p-8 md:p-16 border-b border-white/20 flex flex-col justify-center overflow-hidden">
               <a
-                href="mailto:j@taminaka.com"
+                href="mailto:contact@jeanvides.com"
                 className="w-full flex items-center justify-between bg-[#ff5a00] text-white p-6 md:p-8 font-mono text-sm uppercase tracking-widest hover:bg-[#e04f00] transition-colors hover:scale-[1.015] active:scale-[0.985] duration-200"
               >
-                <span>j@taminaka.com</span>
+                <span>contact@jeanvides.com</span>
                 <ArrowRight size={20} />
               </a>
             </div>

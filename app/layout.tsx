@@ -13,7 +13,7 @@ const spaceMono = Space_Mono({
   subsets: ["latin"],
 });
 
-const url = "https://jean.taminaka.com";
+const url = "https://jeanvides.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(url),

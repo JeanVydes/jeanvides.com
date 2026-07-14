@@ -1,3 +1,3 @@
-# jean.taminaka.com
+# jeanvides.com
 
 Personal portfolio.

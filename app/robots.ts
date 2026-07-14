@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://jean.taminaka.com/sitemap.xml",
+    sitemap: "https://jeanvides.com/sitemap.xml",
   };
 }
