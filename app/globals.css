@@ -2,8 +2,8 @@
 @config "../tailwind.config.ts";
 
 :root {
-  --background: #EFEEEA;
-  --foreground: #1F1E1A;
+  --background: #efeeea;
+  --foreground: #1f1e1a;
 }
 
 @theme inline {
@@ -18,4 +18,3 @@ body {
   color: var(--foreground);
   font-family: var(--font-space-grotesk), sans-serif;
 }
-

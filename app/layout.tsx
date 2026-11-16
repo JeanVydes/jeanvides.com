@@ -18,15 +18,14 @@ const url = "https://jeanvides.com";
 export const metadata: Metadata = {
   metadataBase: new URL(url),
   title: {
-    default: "Jean Vides | Backend Engineer & Creative Designer",
+    default: "Jean Vides | Systems Engineer & ML Researcher",
     template: "%s | Jean Vides",
   },
   description:
-    "Portfolio of Jean Vides — Backend Engineer & Creative Designer. Rust, distributed systems, AI/ML, and design.",
+    "Portfolio of Jean Vides — Systems Engineer & ML Researcher. Rust, distributed systems, AI/ML, and design.",
   keywords: [
     "Jean Vides",
-    "backend engineer",
-    "creative designer",
+    "systems engineer",
     "Rust",
     "portfolio",
     "software engineering",
@@ -52,23 +51,23 @@ export const metadata: Metadata = {
     locale: "en_US",
     url,
     siteName: "Jean Vides | Portfolio",
-    title: "Jean Vides | Backend Engineer & Creative Designer",
+    title: "Jean Vides | Systems Engineer & ML Researcher",
     description:
-      "Portfolio of Jean Vides — Backend Engineer & Creative Designer. Rust, distributed systems, AI/ML, and design.",
+      "Portfolio of Jean Vides — Systems Engineer & ML Researcher. Rust, distributed systems, AI/ML, and design.",
     images: [
       {
         url: `${url}/api/og`,
         width: 1200,
         height: 630,
-        alt: "Jean Vides — Backend Engineer & Creative Designer",
+        alt: "Jean Vides — Systems Engineer & ML Researcher",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Jean Vides | Backend Engineer & Creative Designer",
+    title: "Jean Vides | Systems Engineer & ML Researcher",
     description:
-      "Portfolio of Jean Vides — Backend Engineer & Creative Designer. Rust, distributed systems, AI/ML, and design.",
+      "Portfolio of Jean Vides — Systems Engineer & ML Researcher. Rust, distributed systems, AI/ML, and design.",
     images: [`${url}/api/og`],
     creator: "@jeanvydes",
   },
